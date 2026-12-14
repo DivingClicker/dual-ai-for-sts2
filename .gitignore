@@ -1,0 +1,28 @@
+# Virtual environments
+.venv/
+venv/
+
+# Python caches & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Model checkpoints & temporary traces/logs
+*.pt
+*.pth
+*.ckpt
+.trace_*.txt
+*.log
+
+# OS / IDE files
+.DS_Store
+.idea/
+.vscode/
+
